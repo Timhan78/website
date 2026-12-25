@@ -1,0 +1,60 @@
+---
+layout: "default"
+title: "Timur Siraziev. People. Data. Social Impact."
+description: "Timur Siraziev works in the UK charity sector and uses data to understand people and communities."
+full_title: true
+person: true
+---
+<header class="hero"><div class="in">
+<nav aria-label="Main"><a href="index.html">Home</a><a href="index.html#about">About</a><a href="index.html#charity">Charity &amp; Community</a><a href="research.html">Research</a><a href="index.html#work-with-me">Work with me</a><a href="insights.html">Insights</a><a href="index.html#contact">Contact</a></nav>
+<div class="top" id="home">
+<div><h1>Timur Siraziev</h1><p class="tag">People. Data. Social Impact.</p><p>I work in the UK charity sector. I support people, manage volunteers and use data to find out what really helps.</p></div>
+<div><p class="count"><b id="n">{{ site.people_supported }}</b><span>people supported<br>and still counting</span></p><div class="crowd" id="crowd" role="img" aria-label="{{ site.people_supported }} red figures, one for each person supported, followed by empty outlines for the people to come">{% assign n = site.people_supported %}{% assign gap = n | modulo: 36 %}{% if gap > 0 %}{% assign gap = 36 | minus: gap %}{% endif %}{% for i in (1..n) %}<svg viewBox="0 0 10 22" aria-hidden="true"><circle cx="5" cy="2.6" r="2.4"/><path d="M1.6 6h6.8q1.4 0 1.4 1.4v6H8.2V22H5.4v-7h-.8v7H1.8v-8.600H.2v-6Q.2 6 1.6 6z"/></svg>{% endfor %}{% if gap > 0 %}{% for i in (1..gap) %}<svg class="next" style="opacity:.9" viewBox="0 0 10 22" aria-hidden="true"><circle cx="5" cy="2.6" r="2.4"/><path d="M1.6 6h6.8q1.4 0 1.4 1.4v6H8.2V22H5.4v-7h-.8v7H1.8v-8.600H.2v-6Q.2 6 1.6 6z"/></svg>{% endfor %}{% endif %}{% for i in (1..36) %}<svg class="next" style="opacity:.9" viewBox="0 0 10 22" aria-hidden="true"><circle cx="5" cy="2.6" r="2.4"/><path d="M1.6 6h6.8q1.4 0 1.4 1.4v6H8.2V22H5.4v-7h-.8v7H1.8v-8.600H.2v-6Q.2 6 1.6 6z"/></svg>{% endfor %}{% for i in (1..36) %}<svg class="next" style="opacity:.55" viewBox="0 0 10 22" aria-hidden="true"><circle cx="5" cy="2.6" r="2.4"/><path d="M1.6 6h6.8q1.4 0 1.4 1.4v6H8.2V22H5.4v-7h-.8v7H1.8v-8.600H.2v-6Q.2 6 1.6 6z"/></svg>{% endfor %}{% for i in (1..36) %}<svg class="next" style="opacity:.25" viewBox="0 0 10 22" aria-hidden="true"><circle cx="5" cy="2.6" r="2.4"/><path d="M1.6 6h6.8q1.4 0 1.4 1.4v6H8.2V22H5.4v-7h-.8v7H1.8v-8.600H.2v-6Q.2 6 1.6 6z"/></svg>{% endfor %}</div><p class="cap">Each red figure is one person I supported home from hospital as a British Red Cross Support Worker. The outlines are for the people I will help next.</p></div>
+</div></div></header>
+
+<main>
+
+<section class="band" id="about"><div class="in me"><div class="photos"><img src="images/timur-siraziev.jpg" alt="Timur Siraziev by the sea in a T-shirt that says Here for humanity"><img src="images/timur-siraziev-red-cross-support-worker.jpg" alt="Timur Siraziev next to a British Red Cross car"><img src="images/timur-siraziev-charity-shop.jpg" alt="Timur Siraziev in a British Red Cross shop"><img src="images/timur-siraziev-data-analysis.jpg" alt="Timur Siraziev at his desk, studying data analysis"></div><div><h2>About</h2>
+<p class="lead">I started in the charity sector by driving patients home from hospital. Now I work with volunteers and study the data behind charity work.</p>
+<p>I trained as a data analyst because I wanted to help people and to know whether the help was working. Before that I spent nearly 20 years in media.</p>
+<ul class="facts"><li>Level 4 Data Analyst Apprenticeship, Corndel and Imperial College London</li><li>Microsoft PL-300, Power BI Data Analyst</li><li>CompTIA IT Fundamentals (ITF+)</li><li>BA in Sociology</li></ul>
+</div></div></section>
+
+
+<section class="band" id="charity"><div class="in"><h2>Charity &amp; Community</h2><div class="roles">
+<div><h3>Home-Start</h3><p>Volunteer Coordinator, North Lanarkshire, from January 2027.</p></div>
+<div><h3>British Red Cross shop</h3><p>Shop Manager in Falmouth since July 2025, with a team of around 30 volunteers.</p></div>
+<div><h3>Emergency Response</h3><p>British Red Cross volunteer in Cornwall. The team helps people after fires, floods and storms.</p></div>
+<div><h3>Home from hospital</h3><p>British Red Cross Support Worker in Dorset from August 2024, working alongside the NHS.</p></div>
+</div></div></section>
+
+
+
+
+
+<section class="band" id="dataviz"><div class="in"><h2>Research</h2><div class="viz">
+<div><h3>Seasonal workers fear not being invited back if they complain</h3><div class="hb wide on"><span>Not being invited back</span><i style="width:100.0%"></i><b>46%</b></div><div class="hb wide"><span>No action would be taken</span><i style="width:78.8%"></i><b>36%</b></div><div class="hb wide"><span>Losing my job</span><i style="width:72.4%"></i><b>33%</b></div><div class="hb wide"><span>Did not know who to tell</span><i style="width:51.2%"></i><b>23%</b></div><div class="hb wide"><span>My right to stay in the UK</span><i style="width:51.2%"></i><b>23%</b></div><div class="hb wide"><span>Employer would find out</span><i style="width:42.5%"></i><b>19%</b></div><div class="hb wide"><span>Language barrier</span><i style="width:28.7%"></i><b>13%</b></div><p class="n">175 seasonal workers in Scotland who had a grievance and did not complain. They could choose more than one reason. Defra Seasonal Workers Survey 2025.</p><p class="go"><a href="beyond-the-harvest.html">Read Beyond the Harvest</a></p></div>
+<div><h3>Extra volunteer hours alone would not close the sales gap</h3><div class="hb"><span>Needed</span><i style="width:100.0%"></i><b>£15.00</b></div><div class="hb on"><span>Found</span><i style="width:13.5%"></i><b>£2.03</b></div><p class="n">Weekly sales per extra volunteer hour. Six fictional shops, synthetic data.</p><p class="go"><a href="https://medium.com/@ts231278/do-more-volunteer-hours-mean-more-sales-ecd8313bdfbe">Read on Medium</a><a href="https://github.com/Timhan78/volunteer-hours-sales-analysis">See the code</a></p></div>
+<div><h3>Youth projects receive the most grant money</h3><div class="hb on"><span>Youth</span><i style="width:100.0%"></i><b>£344m</b></div><div class="hb"><span>Health</span><i style="width:75.0%"></i><b>£258m</b></div><div class="hb"><span>Family</span><i style="width:49.1%"></i><b>£169m</b></div><div class="hb"><span>Elderly</span><i style="width:46.2%"></i><b>£159m</b></div><div class="hb"><span>Poverty</span><i style="width:31.4%"></i><b>£108m</b></div><div class="hb"><span>Refugee</span><i style="width:14.2%"></i><b>£49m</b></div><p class="n">360Giving data, 2022 to 2024. Grants of £1,000 to £100,000, sorted by keyword. About half of the grants could be sorted.</p><p class="go"><a href="https://github.com/Timhan78/charity-grant-analysis">See the project on GitHub</a></p></div>
+<div><h3>A full shift doubles my steps</h3><div class="hb"><span>Day off</span><i style="width:45.2%"></i><b>5,200</b></div><div class="hb"><span>Half shift</span><i style="width:69.6%"></i><b>8,000</b></div><div class="hb on"><span>Full shift</span><i style="width:100.0%"></i><b>11,500</b></div><p class="n">Median steps for the whole day. My Garmin data and work rota, from August 2025.</p><p class="go"><a href="https://github.com/Timhan78/step-count-analysis">See the project on GitHub</a></p></div>
+</div><p class="go" style="margin-top:36px"><a style="color:#fff" href="research.html">All research</a></p></div></section>
+
+
+<section class="band" id="work-with-me"><div class="in"><h2>Does your charity need help with data?</h2><p class="lead">I am open to data projects with charities. Send me the question you need to answer, and we will see what your data can tell us.</p><div class="roles">
+<div><h3>Reports</h3><p>A clear report for your trustees, funders or team, in plain English.</p></div>
+<div><h3>Dashboards</h3><p>A Power BI dashboard with the numbers you check most often.</p></div>
+<div><h3>Visualisation</h3><p>Charts and infographics that each show one clear message.</p></div>
+<div><h3>Open data</h3><p>Public data on grants or social issues to support your case.</p></div>
+</div><p class="ask"><a href="mailto:tim2022uk@outlook.com?subject=Charity%20data%20project">Email me about your project</a><button type="button" class="copy" id="copy-mail">Copy my email address</button></p><p class="addr">tim2022uk@outlook.com</p><p>Tell me what you want to know, what data you have and when you need it. Please do not send personal data in the first email.</p></div></section>
+<section class="band" id="home-insights"><div class="in two"><h2>Insights</h2><div><div class="posts">{% for post in site.posts limit:3 %}<a href="{% if post.link %}{{ post.link }}{% else %}{{ post.slug }}.html{% endif %}"><h3>{{ post.title }}</h3><span>{% if post.link %}{{ post.date | date: "%B %Y" }}, on {{ post.site }}{% else %}{{ post.date | date: "%-d %B %Y" }}{% endif %}</span></a>{% endfor %}</div><a class="more" href="insights.html">All articles</a></div></div></section>
+
+
+<section class="band" id="contact"><div class="in two"><h2>Contact</h2><div><p>Write to me about charity work, data or research.</p><p class="mail"><a href="mailto:tim2022uk@outlook.com">tim2022uk@outlook.com</a></p><p>These are my official profiles.</p><div class="links"><a rel="me" href="https://www.linkedin.com/in/timursiraziev/">LinkedIn</a><a rel="me" href="https://medium.com/@ts231278">Medium</a><a rel="me" href="https://github.com/Timhan78">GitHub</a></div></div></div></section>
+</main><script>
+{const n=document.getElementById('n'),N=+n.textContent,m=[...document.querySelectorAll('#crowd svg')].slice(0,N);
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches&&!document.hidden){let t0,last=0;for(const x of m)x.classList.add('off');
+const set=k=>{for(;last<k;last++)m[last].classList.remove('off');n.textContent=k};
+const step=t=>{t0??=t;const p=Math.min(1,(t-t0)/2200);set(Math.round(N*(1-(1-p)**3)));if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step);setTimeout(()=>set(N),2600)}}
+</script><script>
+{const b=document.getElementById('copy-mail');b.onclick=async()=>{const t=b.textContent;try{await navigator.clipboard.writeText('tim2022uk@outlook.com');b.textContent='Copied'}catch{getSelection().selectAllChildren(document.querySelector('.addr'));b.textContent='Address selected, now copy it'}setTimeout(()=>b.textContent=t,2500)}}
+</script>

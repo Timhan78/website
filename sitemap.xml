@@ -1,0 +1,10 @@
+---
+layout: null
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>{{ site.url }}/</loc></url>
+<url><loc>{{ site.url }}/research.html</loc></url>
+<url><loc>{{ site.url }}/insights.html</loc></url>
+{% for post in site.posts %}{% unless post.link %}<url><loc>{{ site.url }}{{ post.url }}</loc><lastmod>{{ post.date | date: "%Y-%m-%d" }}</lastmod></url>
+{% endunless %}{% endfor %}</urlset>

@@ -1,0 +1,15 @@
+# The number of people on the home page. Change it here only.
+people_supported: 360
+
+# Google Analytics. Put your ID between the quotes, for example "G-ABC123".
+analytics: ""
+
+# Site settings
+title: "Timur Siraziev"
+url: "https://www.timursiraziev.com"
+permalink: /:title.html
+timezone: Europe/London
+exclude: [README.md]
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: post}

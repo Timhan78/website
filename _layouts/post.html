@@ -1,0 +1,9 @@
+---
+layout: default
+---
+{% if page.link %}<meta http-equiv="refresh" content="0; url={{ page.link }}">{% endif %}
+<header class="sub"><div class="in">{% include nav.html %}<h1>{{ page.title }}</h1><p class="date">{{ page.date | date: "%-d %B %Y" }}</p></div></header>
+<main class="band"><div class="art">
+{% if page.link %}<p><a href="{{ page.link }}">Read this article on {{ page.site }}</a></p>{% endif %}
+{{ content }}
+<p><a href="insights.html">All articles</a></p></div></main>

@@ -1,0 +1,6 @@
+---
+layout: "default"
+title: "Insights"
+description: "Articles by Timur Siraziev about charity work, people and data."
+---
+<header class="sub"><div class="in">{% include nav.html %}<h1 id="insights-top">Insights</h1><p>Notes on charity work, people and data.</p></div></header><main class="band"><div class="in posts">{% for post in site.posts %}<a href="{% if post.link %}{{ post.link }}{% else %}{{ post.slug }}.html{% endif %}"><h3>{{ post.title }}</h3><span>{% if post.link %}{{ post.date | date: "%B %Y" }}, on {{ post.site }}{% else %}{{ post.date | date: "%-d %B %Y" }}{% endif %}</span></a>{% endfor %}</div></main>

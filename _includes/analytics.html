@@ -1,0 +1,7 @@
+<div class="consent" id="consent" hidden><span>May I use Google Analytics cookies to see which pages people read?</span><button type="button" id="yes">Accept</button><button type="button" id="no">Decline</button></div>
+<script>
+{const box=document.getElementById('consent'),get=()=>{try{return localStorage.getItem('analytics')}catch{return null}},put=v=>{try{localStorage.setItem('analytics',v)}catch{}};
+const start=()=>{const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id={{ site.analytics }}';document.head.append(s);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config','{{ site.analytics }}')};
+const c=get();if(c==='yes')start();else if(c!=='no')box.hidden=false;
+document.getElementById('yes').onclick=()=>{put('yes');box.hidden=true;start()};document.getElementById('no').onclick=()=>{put('no');box.hidden=true}}
+</script>
